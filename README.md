@@ -39,8 +39,8 @@ A Windows desktop app for managing a small book inventory, built in C# with WPF 
 Requirements: Windows and the [.NET 10 SDK](https://dotnet.microsoft.com/download) (or Visual Studio with the .NET desktop workload).
 
 ```bash
-git clone <this repo>
-cd "<repo folder>/Assignment 6"
+git clone https://github.com/Drezvani2003/book-inventory-wpf.git
+cd "book-inventory-wpf/Assignment 6"
 dotnet run
 ```
 
