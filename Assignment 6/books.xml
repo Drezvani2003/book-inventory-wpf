@@ -1,0 +1,55 @@
+<?xml version="1.0" standalone="yes"?>
+<!--
+  FILE          : books.xml
+  PROJECT       : PROG2511 - Assignment 6 (Book Inventory - WPF MVVM)
+  PROGRAMMER    : Danial Rezvanirashidabad
+  FIRST VERSION : 2026-11-20
+  DESCRIPTION   :
+    Sample data for the Book Inventory application. Each <Book> element is
+    one row of the "Book" table that BookDAL reads with DataSet.ReadXml.
+    Several authors are separated by a semicolon. The descriptions are
+    written in my own words.
+
+  REFERENCES (APA 7) - sources for the title, author(s) and ISBN of each book:
+    Hickman, J., & Ribic, E. (2016). Secret wars. Marvel.
+        https://www.penguin.com.au/books/secret-wars-9780785198956
+    Kishimoto, M. (2006). Naruto, Vol. 11: Impassioned efforts. VIZ Media.
+        https://www.simonandschuster.co.uk/books/Naruto-Vol-11/Masashi-Kishimoto/9781421502410
+    Sapkowski, A. (2022). The last wish: Introducing the Witcher (D. Stok, Trans.). Orbit.
+        https://www.hachettebookgroup.com/titles/andrzej-sapkowski/the-last-wish/9780316452465/
+    Tolkien, J. R. R. (2012). The lord of the rings. Mariner Books.
+        https://www.tolkienbooks.us/?p=6239
+
+  NOTE : The program removes these comments if the file is saved from the
+         application, because DataSet.WriteXml only writes the data.
+-->
+<BookInventory>
+	<!-- Reference: Sapkowski (2022), Orbit edition -->
+	<Book>
+		<Title>The Witcher: The Last Wish</Title>
+		<Authors>Andrzej Sapkowski</Authors>
+		<ISBN>978-0316452465</ISBN>
+		<Description>The first Witcher book. A collection of linked short stories about Geralt of Rivia, a monster hunter for hire, told while he recovers from his wounds at a temple.</Description>
+	</Book>
+	<!-- Reference: Tolkien (2012), Mariner Books one-volume edition -->
+	<Book>
+		<Title>The Lord of the Rings</Title>
+		<Authors>J.R.R. Tolkien</Authors>
+		<ISBN>978-0544003415</ISBN>
+		<Description>All three parts in one volume. Frodo Baggins and the Fellowship set out to destroy the One Ring in the fires of Mount Doom before the Dark Lord Sauron can take it back.</Description>
+	</Book>
+	<!-- Reference: Hickman and Ribic (2016), Marvel trade paperback -->
+	<Book>
+		<Title>Avengers: Secret Wars</Title>
+		<Authors>Jonathan Hickman; Esad Ribic</Authors>
+		<ISBN>978-0785198956</ISBN>
+		<Description>The ending of Hickman's Avengers story. After the universes collide and are destroyed, Doctor Doom rules what is left as a god, and a small group of surviving heroes tries to set things right.</Description>
+	</Book>
+	<!-- Reference: Kishimoto (2006), VIZ Media Shonen Jump edition -->
+	<Book>
+		<Title>Naruto, Vol. 11: Impassioned Efforts</Title>
+		<Authors>Masashi Kishimoto</Authors>
+		<ISBN>978-1421502410</ISBN>
+		<Description>Naruto trains with his new teacher Jiraiya for the finals of the Chunin Exams and learns to use the chakra of the Nine-Tailed Fox sealed inside him.</Description>
+	</Book>
+</BookInventory>

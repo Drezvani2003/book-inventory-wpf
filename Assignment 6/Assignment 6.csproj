@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<!--
+    FILE          : Assignment 6.csproj
+    PROJECT       : PROG2511 - Assignment 6 (Book Inventory - WPF MVVM)
+    PROGRAMMER    : Danial Rezvanirashidabad
+    FIRST VERSION : 2026-11-20
+    DESCRIPTION   :
+      Project file for Book Inventory, a WPF application that manages an
+      inventory of books using the MVVM pattern. Targets .NET 10 (not .NET
+      Framework). The namespaces the code needs are imported here with
+      <Using> items, so the source files do not use the "using" keyword.
+  -->
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<RootNamespace>Assignment_6</RootNamespace>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UseWPF>true</UseWPF>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- WPF projects do not import System.IO automatically, so it is listed here -->
+		<Using Include="System" />
+		<Using Include="System.Collections.Generic" />
+		<Using Include="System.IO" />
+		<Using Include="System.Linq" />
+		<Using Include="System.Collections.ObjectModel" />
+		<Using Include="System.ComponentModel" />
+		<Using Include="System.Data" />
+		<Using Include="System.Xml" />
+		<Using Include="System.Windows" />
+		<Using Include="System.Windows.Controls" />
+		<Using Include="System.Windows.Input" />
+		<Using Include="Microsoft.Win32" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Sample data file, copied next to the program when it is built -->
+		<None Update="books.xml">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+</Project>
